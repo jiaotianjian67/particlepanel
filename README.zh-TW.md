@@ -104,6 +104,23 @@
 
 點選圖片可查看 1080p 原圖。
 
+**Axiom · 預設**
+
+[![Axiom · 預設](screenshots/night/preset-axiom.png)](screenshots/night/preset-axiom.png)
+
+以下四款主題使用相同的夜景、鏡頭與時間軸，方便比較標題列、按鈕與選取狀態。
+
+| **VS** | **VS Code** |
+| :---: | :---: |
+| [![VS](screenshots/night/preset-vs.png)](screenshots/night/preset-vs.png) | [![VS Code](screenshots/night/preset-vscode.png)](screenshots/night/preset-vscode.png) |
+
+| **Google** | **Win 磁貼** |
+| :---: | :---: |
+| [![Google](screenshots/night/preset-google.png)](screenshots/night/preset-google.png) | [![Win 磁貼](screenshots/night/preset-windows-tile.png)](screenshots/night/preset-windows-tile.png) |
+
+<details>
+<summary>自訂顏色、字型與版面配置</summary>
+
 | Axiom · 主題色與透明度 | Google · 選色器與配色 |
 | :---: | :---: |
 | [![Axiom · 主題色與透明度](screenshots/night/axiom.png)](screenshots/night/axiom.png) | [![Google · 選色器與配色](screenshots/night/theme.png)](screenshots/night/theme.png) |
@@ -115,6 +132,8 @@
 | 版面配置管理 | 浮動參數面板 |
 | :---: | :---: |
 | [![版面配置管理](screenshots/night/layouts.png)](screenshots/night/layouts.png) | [![浮動參數面板](screenshots/night/floating.png)](screenshots/night/floating.png) |
+
+</details>
 
 ### 效能設定 · 1.8.1-beta.1
 

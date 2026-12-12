@@ -104,6 +104,23 @@
 
 画像をクリックすると 1080p の原寸で表示できます。
 
+**Axiom · 初期設定**
+
+[![Axiom · 初期設定](screenshots/night/preset-axiom.png)](screenshots/night/preset-axiom.png)
+
+同じ夜景、視点、タイムラインで、ほかの 4 種類のテーマのタイトルバー、ボタン、選択表示を比較できます。
+
+| **VS** | **VS Code** |
+| :---: | :---: |
+| [![VS](screenshots/night/preset-vs.png)](screenshots/night/preset-vs.png) | [![VS Code](screenshots/night/preset-vscode.png)](screenshots/night/preset-vscode.png) |
+
+| **Google** | **Windows タイル** |
+| :---: | :---: |
+| [![Google](screenshots/night/preset-google.png)](screenshots/night/preset-google.png) | [![Windows タイル](screenshots/night/preset-windows-tile.png)](screenshots/night/preset-windows-tile.png) |
+
+<details>
+<summary>配色・フォント・レイアウトの調整</summary>
+
 | Axiom · テーマ色と透明度 | Google · カラーピッカーと配色 |
 | :---: | :---: |
 | [![Axiom · テーマ色と透明度](screenshots/night/axiom.png)](screenshots/night/axiom.png) | [![Google · カラーピッカーと配色](screenshots/night/theme.png)](screenshots/night/theme.png) |
@@ -115,6 +132,8 @@
 | レイアウトの管理 | フローティング設定パネル |
 | :---: | :---: |
 | [![レイアウトの管理](screenshots/night/layouts.png)](screenshots/night/layouts.png) | [![フローティング設定パネル](screenshots/night/floating.png)](screenshots/night/floating.png) |
+
+</details>
 
 ### パフォーマンス設定 · 1.8.1-beta.1
 

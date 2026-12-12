@@ -104,6 +104,23 @@ Combine 14 shapes, 22 particle types and 12 motions. Scenes are saved in `config
 
 Select an image to view the full 1080p screenshot.
 
+**Axiom · Default**
+
+[![Axiom · Default](screenshots/night/preset-axiom.png)](screenshots/night/preset-axiom.png)
+
+Compare the title bars, buttons and selections across four alternative themes with the same night scene, camera and timeline.
+
+| **VS** | **VS Code** |
+| :---: | :---: |
+| [![VS](screenshots/night/preset-vs.png)](screenshots/night/preset-vs.png) | [![VS Code](screenshots/night/preset-vscode.png)](screenshots/night/preset-vscode.png) |
+
+| **Google** | **Windows Tiles** |
+| :---: | :---: |
+| [![Google](screenshots/night/preset-google.png)](screenshots/night/preset-google.png) | [![Windows Tiles](screenshots/night/preset-windows-tile.png)](screenshots/night/preset-windows-tile.png) |
+
+<details>
+<summary>Customize colors, fonts and layout</summary>
+
 | Axiom · Accent color and opacity | Google · Color picker and palette |
 | :---: | :---: |
 | [![Axiom · Accent color and opacity](screenshots/night/axiom.png)](screenshots/night/axiom.png) | [![Google · Color picker and palette](screenshots/night/theme.png)](screenshots/night/theme.png) |
@@ -115,6 +132,8 @@ Select an image to view the full 1080p screenshot.
 | Layout presets | Floating properties panel |
 | :---: | :---: |
 | [![Layout presets](screenshots/night/layouts.png)](screenshots/night/layouts.png) | [![Floating properties panel](screenshots/night/floating.png)](screenshots/night/floating.png) |
+
+</details>
 
 ### Performance settings · 1.8.1-beta.1
 
