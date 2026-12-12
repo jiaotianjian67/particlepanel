@@ -20,7 +20,7 @@
 
 <sub>全 45 発の夜空に重なる金色の尾と赤い牡丹 · ParticlePanel 1.8.0 · Iris / iterationT 3.2.0 High · 1920 × 1080</sub>
 
-[導入方法](#download) · [初めての花火ショー](#quickstart) · [パーティクルの配置](#particles) · [画面と画質](#quality) · [書き出しとマルチプレイ](#export) · [開発と謝辞](#credits)
+[導入方法](#download) · [初めての花火ショー](#quickstart) · [パーティクルの配置](#particles) · [画面と画質](#quality) · [外観プレビュー](#appearance) · [書き出しとマルチプレイ](#export) · [開発と謝辞](#credits)
 
 </div>
 
@@ -98,11 +98,29 @@
 
 **1.8.0** · 上部の「外观」で 5 つのテーマ、透明度、文字サイズ、配色を選べます。「布局」でパネル配置を、タイムラインの「键位」でキー割り当てを変更できます。
 
-**1.8.1-beta.1** · 両エディターの共通設定「设置」から外観、キー、性能を選べます。「性能」のスライダーを離すと端末に保存され、次の開花から反映されます。
+<a id="appearance"></a>
 
-| テーマとカラーピッカー · 1.8.0 | 描画の細かさと開花時の煙 · 1.8.1-beta.1 |
+### 外観プレビュー · 1.8.0
+
+画像をクリックすると 1080p の原寸で表示できます。
+
+| Axiom · テーマ色と透明度 | Google · カラーピッカーと配色 |
 | :---: | :---: |
-| ![テーマとカラーピッカー](screenshots/night/theme.png) | ![描画の細かさと開花時の煙](screenshots/night/performance.png) |
+| [![Axiom · テーマ色と透明度](screenshots/night/axiom.png)](screenshots/night/axiom.png) | [![Google · カラーピッカーと配色](screenshots/night/theme.png)](screenshots/night/theme.png) |
+
+| フォントと文字サイズ | 角の丸み · 6 px |
+| :---: | :---: |
+| [![フォントと文字サイズ](screenshots/night/fonts.png)](screenshots/night/fonts.png) | [![角の丸み · 6 px](screenshots/night/corners.png)](screenshots/night/corners.png) |
+
+| レイアウトの管理 | フローティング設定パネル |
+| :---: | :---: |
+| [![レイアウトの管理](screenshots/night/layouts.png)](screenshots/night/layouts.png) | [![フローティング設定パネル](screenshots/night/floating.png)](screenshots/night/floating.png) |
+
+### パフォーマンス設定 · 1.8.1-beta.1
+
+両エディターの共通設定「设置」から外観、キー、性能を選べます。「性能」のスライダーを離すと端末に保存され、次の開花から反映されます。
+
+![描画の細かさと開花時の煙](screenshots/night/performance.png)
 
 - 5 段階の設定で星 1 個が 1 ティックに出す通常の尾の粒子数を 1～5 個に制限します。初期値は 4（细腻）。大玉は広がりに応じて星を補います。
 - 開花時の煙は既存の演目でも初期設定でオフです。オンにすると各花火の煙の倍率が適用されます。打ち上げ中の煙は残ります。

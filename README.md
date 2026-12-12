@@ -20,7 +20,7 @@
 
 <sub>45 发烟花秀，金色尾迹与红色牡丹在夜空交叠 · ParticlePanel 1.8.0 · Iris / iterationT 3.2.0 High · 1920 × 1080</sub>
 
-[安装与版本](#download) · [第一场烟花秀](#quickstart) · [粒子场景](#particles) · [界面与画质](#quality) · [导出与多人演出](#export) · [开发与致谢](#credits)
+[安装与版本](#download) · [第一场烟花秀](#quickstart) · [粒子场景](#particles) · [界面与画质](#quality) · [外观预览](#appearance) · [导出与多人演出](#export) · [开发与致谢](#credits)
 
 </div>
 
@@ -98,11 +98,29 @@
 
 **1.8.0** · 顶栏「外观」可切换五套主题，调整透明度、字号和配色。「布局」可调整面板位置。烟花时间线的「键位」可修改快捷键。
 
-**1.8.1-beta.1** · 两个面板共用「设置 → 外观 / 键位 / 性能」。在「性能」里拖动滑条，松手保存，下一次爆炸生效。偏好仅保存在本机。
+<a id="appearance"></a>
 
-| 主题与取色器 · 1.8.0 | 细节强度与爆炸烟雾 · 1.8.1-beta.1 |
+### 外观预览 · 1.8.0
+
+点击图片查看 1080p 原图。
+
+| Axiom · 主题色与透明度 | Google · 取色器与配色 |
 | :---: | :---: |
-| ![主题与取色器](screenshots/night/theme.png) | ![细节强度与爆炸烟雾](screenshots/night/performance.png) |
+| [![Axiom · 主题色与透明度](screenshots/night/axiom.png)](screenshots/night/axiom.png) | [![Google · 取色器与配色](screenshots/night/theme.png)](screenshots/night/theme.png) |
+
+| 字体选择与字号 | 圆角半径 · 6 px |
+| :---: | :---: |
+| [![字体选择与字号](screenshots/night/fonts.png)](screenshots/night/fonts.png) | [![圆角半径 · 6 px](screenshots/night/corners.png)](screenshots/night/corners.png) |
+
+| 布局预设管理 | 浮动参数面板 |
+| :---: | :---: |
+| [![布局预设管理](screenshots/night/layouts.png)](screenshots/night/layouts.png) | [![浮动参数面板](screenshots/night/floating.png)](screenshots/night/floating.png) |
+
+### 性能设置 · 1.8.1-beta.1
+
+两个面板共用「设置 → 外观 / 键位 / 性能」。在「性能」里拖动滑条，松手保存，下一次爆炸生效。偏好仅保存在本机。
+
+![细节强度与爆炸烟雾](screenshots/night/performance.png)
 
 - 五档分别限制每颗星每游戏刻生成的普通尾迹粒子数（1–5）。默认第 4 档「细腻」，大球体按扩散幅度补星。
 - 爆炸烟雾默认关闭，旧演出同样生效。开启后沿用每发的烟尘倍率。升空尾烟保留。
