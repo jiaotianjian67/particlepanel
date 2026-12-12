@@ -1,13 +1,19 @@
 # ParticlePanel 交接文档 / HANDOFF
 
 > **项目**：ParticlePanel（Fabric 模组，Minecraft 26.1.2，依赖 AnotherColorBlock / ParticleEx）
-> **当前版本**：`1.8.0+26.1.2`
+> **正式版**：`1.8.0+26.1.2` · **预发布版**：`1.8.1-beta.1+26.1.2`
 > **最后更新**：2026-12-12
 > **优化报告**：见 [优化报告](docs/OPTIMIZATION_v1.8.0-beta.5.md)（及 `beta.2`–`beta.4` 报告）
 > **读者**：接手本项目的另一个 AI 或工程师。读完本文 + `README.md` 即可从零构建、测试、继续开发。
 > **原则**：`src/` 是唯一权威源码；`dist/` 是可直接安装的成品；`dev/patches` 只是历史补丁，不要把它们当作可重复执行的构建步骤。
 
 ---
+
+## 下个版本待办 · 验证火花碰撞框同步
+
+- [ ] **待复现**。已核对 [v1.8.0 的 ParticleLightMixin.java 第 412–421 行](https://github.com/jiaotianjian67/Particle_Panel/blob/v1.8.0/src/main/java/com/particlepanel/mixin/ParticleLightMixin.java#L412-L421) 和 [PR #36 原审查意见](https://github.com/jiaotianjian67/Particle_Panel/pull/36#discussion_r4897500570)。空中快速路径直接更新 `x/y/z`，没有同步碰撞框。接近方块切回 `move()` 时可能回跳或在错误位置碰撞。游戏内现象尚未复现。
+- [ ] 固定预设、种子、镜头和方块布局，让同一条火花轨迹先通过空区再靠近方块。分别用 `-Dparticlepanel.optV5B=true` 与 `-Dparticlepanel.optV5B=false` 回放，对照切换前后的位置、碰撞框与首次碰撞点。
+- [ ] 仅在复现后修正位置与碰撞框同步，并补充覆盖空中快速路径切回 `move()` 的回归用例。未复现则记录环境及对照结果，保留待查状态。
 
 ## 0. 30 秒速览
 

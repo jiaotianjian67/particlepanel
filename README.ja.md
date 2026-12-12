@@ -1,314 +1,160 @@
 <div align="center">
 
-<img src="src/main/resources/assets/particlepanel/icon.png" width="96" alt="ParticlePanel Icon" />
+<img src="src/main/resources/assets/particlepanel/icon.png" width="76" alt="ParticlePanel" />
 
-# 🎆 ParticlePanel · パーティクルパネル & 花火ショー
+# ParticlePanel
 
-**Minecraft 26.1.2（Fabric）向け インゲーム パーティクルプリセットパネル & 634種リアル花火ショーエディター**  
-*前提MOD [AnotherColorBlock (ParticleEx)](https://github.com/noone89A/AnotherColorBlock) 用のクライアント／サーバー拡張MOD*
+[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md) · **日本語**
 
-<p>
-  <a href="README.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.en.md">English</a> · <strong>日本語</strong>
-</p>
+**Minecraft の中でパーティクルを重ね、打ち上げからフィナーレまで花火を演出。**
 
-<p>
-  <a href="https://github.com/jiaotianjian67/particlepanel/releases/latest">
-    <img src="https://img.shields.io/github/v/release/jiaotianjian67/particlepanel?label=Release&color=ff6b6b" alt="Latest Release" />
-  </a>
-  <a href="https://github.com/jiaotianjian67/particlepanel/releases">
-    <img src="https://img.shields.io/github/downloads/jiaotianjian67/particlepanel/total?label=Downloads&color=4ecdc4" alt="Total Downloads" />
-  </a>
-  <img src="https://img.shields.io/badge/Minecraft-26.1.2-62b47a?logo=minecraft" alt="Minecraft 26.1.2" />
-  <img src="https://img.shields.io/badge/Loader-Fabric%200.17+-dbd0b4" alt="Fabric Loader 0.17+" />
-  <a href="https://github.com/noone89A/AnotherColorBlock">
-    <img src="https://img.shields.io/badge/Requires-AnotherColorBlock%20(ParticleEx)-f59e0b?logo=github" alt="Requires AnotherColorBlock" />
-  </a>
-  <a href="LICENSE">
-    <img src="https://img.shields.io/github/license/jiaotianjian67/particlepanel?color=blue" alt="License GPL-3.0" />
-  </a>
-  <a href="https://github.com/jiaotianjian67/particlepanel/stargazers">
-    <img src="https://img.shields.io/github/stars/jiaotianjian67/particlepanel?style=flat&color=yellow" alt="GitHub Stars" />
-  </a>
-</p>
+花火プリセット 634 種 · 行事別セット 22 種 · マルチトラック編集 · コマンドブロック再生
 
-[📥 ダウンロードと導入](#download) · [🖼️ スクリーンショット](#showcase) · [✨ 主な機能](#features) · [🚀 クイックスタート](#quickstart) · [🧱 コマンドブロック出力](#export) · [📦 前提MOD・ライセンス](#credits) · [📈 プロジェクト成長](#star-history)
+[![Minecraft 26.1.2](https://img.shields.io/badge/Minecraft-26.1.2-34765e)](#download) [![Fabric](https://img.shields.io/badge/Fabric-0.17.0%2B-665785)](#download) [![Downloads](https://img.shields.io/github/downloads/jiaotianjian67/Particle_Panel/total?color=256b9c)](https://github.com/jiaotianjian67/Particle_Panel/releases) [![GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-485466)](LICENSE)
 
-<br />
-
-<img src="screenshots/fireworks_show.png" width="820" alt="ParticlePanel 花火打ち上げ＆爆発プレビュー" />
-
-</div>
-
----
-
-<a id="download"></a>
-
-## 📥 ダウンロードと導入
-
-> [!IMPORTANT]
-> 本MODは **[AnotherColorBlock（ParticleEx）](https://github.com/noone89A/AnotherColorBlock)** の拡張MODです。**AnotherColorBlock と Fabric API の両方が必須**であり、不足している場合は不完全な読み込みを防ぐため Fabric が起動を拒否します。
-
-### 📦 最新リリース
-
-- **GitHub Releases**：👉 **[ParticlePanel Releases（最新正式版 v1.8.0+26.1.2）](https://github.com/jiaotianjian67/particlepanel/releases/latest)**
-- 配布ファイル：
-  - `particlepanel-<version>+26.1.2.jar` — MOD本体（クライアント・サーバー両用）
-  - `SHA256SUMS.txt` — ハッシュ検証ファイル
-
-### 🧩 動作環境と依存関係
-
-| 項目 | バージョン要件 | 備考 / 入手先 |
-| --- | --- | --- |
-| **Minecraft** | `26.1.2`（`>=26.1 <26.2`） | Java 25（公式ランチャー同梱の `java-runtime-epsilon` で動作） |
-| **Fabric Loader** | `>=0.17.0` | `0.19.3` で回帰テスト済み |
-| **Fabric API** | `0.153.0+26.1.2` | [FabricMC/fabric](https://github.com/FabricMC/fabric) |
-| **AnotherColorBlock (`particleex`)** | `26.1.2`（`>=1.0.0`） | **必須前提MOD**：[noone89A/AnotherColorBlock](https://github.com/noone89A/AnotherColorBlock)（[Releases](https://github.com/noone89A/AnotherColorBlock/releases)） |
-
-### 🔧 インストール手順
-
-1. 以下の3つの `.jar` を `mods/` フォルダに配置します：
-   - `AnotherColorBlock-26.1.2.jar`
-   - `fabric-api-0.153.0+26.1.2.jar`
-   - `particlepanel-1.8.0+26.1.2.jar`（[Releases](https://github.com/jiaotianjian67/particlepanel/releases/latest) から取得）
-2. **シングルプレイ**：Minecraft `26.1.2` Fabric クライアントをそのまま起動します。
-3. **マルチプレイでのショー再現**（`environment: "*"`）：
-   - 自分だけのプレビュー用途であればクライアント側のみの導入で動作します。
-   - 「コマンドブロック出力＋ボタンでサーバー全体へ花火ショーを再現」する場合は、**サーバーと閲覧する全クライアント双方**に ParticlePanel と AnotherColorBlock を導入してください（バニラクライアントではパーティクルが表示されません）。
-
----
+**[正式版をダウンロード 1.8.0](https://github.com/jiaotianjian67/Particle_Panel/releases/tag/v1.8.0)**　·　[先行版を試す 1.8.1-beta.1](https://github.com/jiaotianjian67/Particle_Panel/releases/tag/v1.8.1-beta.1)　·　[更新履歴](https://github.com/jiaotianjian67/Particle_Panel/releases)
 
 <a id="showcase"></a>
 
-## 🖼️ スクリーンショット
+![全 45 発の夜空に重なる金色の尾と赤い牡丹](screenshots/night/skyline.png)
 
-| 🎆 花火ショーエディター（サムネイル＋タイムライン） | 🎇 打ち上げ軌跡＆爆発ショー |
-| :---: | :---: |
-| ![花火ショーエディター](screenshots/fireworks_ui.png) | ![花火ショー](screenshots/fireworks_show.png) |
+<sub>全 45 発の夜空に重なる金色の尾と赤い牡丹 · ParticlePanel 1.8.0 · Iris / iterationT 3.2.0 High · 1920 × 1080</sub>
 
-| ✍️ カスタム／日本語・中国語テキスト花火 | 🎨 カラーキーフレーム＆ピッカー |
-| :---: | :---: |
-| ![テキスト花火](screenshots/fireworks_text.png) | ![カラーピッカー](screenshots/fireworks_picker.png) |
+[導入方法](#download) · [初めての花火ショー](#quickstart) · [パーティクルの配置](#particles) · [画面と画質](#quality) · [書き出しとマルチプレイ](#export) · [開発と謝辞](#credits)
 
-| 🤖 AI ショー自動編成 | 🏮 22種類の季節・祝祭プリセット |
-| :---: | :---: |
-| ![AI自動編成](screenshots/fireworks_ai.png) | ![祝祭テンプレート](screenshots/fireworks_festival.png) |
+</div>
 
-| 🧱 コマンドブロック／データパック出力 | ⏱️ タイムライン（再生時間ラベル＆ドラッグ編集） |
-| :---: | :---: |
-| ![コマンドブロック出力](screenshots/fireworks_export.png) | ![タイムライン](screenshots/fireworks_timeline.png) |
+<a id="download"></a>
 
-<details>
-<summary>📸 その他のスクリーンショット（パーティクルパネル / 44種花火一覧 / ガイド / シーン）</summary>
+## 導入方法
 
-| 🎛️ パーティクルプリセットパネル | ✨ パーティクルシーン表示 |
-| :---: | :---: |
-| ![パーティクルパネル](screenshots/panel.png) | ![シーン表示](screenshots/showcase.png) |
+**Minecraft 26.1.2**、Java 25、Fabric Loader 0.17.0 以上を使用します。同じゲーム環境の `mods/` フォルダーに次の 3 つを入れ、ゲームを再起動してください。
 
-| 🎇 44種類のクラシック花火一覧 | 🧭 5ステップハイライトガイド |
-| :---: | :---: |
-| ![花火一覧](screenshots/fireworks_gallery.png) | ![インタラクティブガイド](screenshots/fireworks_guide.png) |
+1. [Fabric API](https://github.com/FabricMC/fabric/releases) · `0.153.0+26.1.2`
+2. [AnotherColorBlock (ParticleEx)](https://github.com/noone89A/AnotherColorBlock/releases) · `AnotherColorBlock-26.1.2.jar`
+3. **ParticlePanel** · 次のうち一方だけを導入します。
 
-</details>
-
----
-
-<a id="features"></a>
-
-## ✨ 主な機能
-
-### 0. 🖥️ Axiom 風 3D ビューポート作業空間＆テーマ刷新（`v1.7.1`）
-- **4辺ドッキング型ライブビューポート**：左ライブラリ・右インスペクタ・下タイムライン・中央 100% 透過 3D ゲーム画面。上部並列タブでパーティクルパネルと花火ショーを切り替えつつ単一カメラを共有し、`Tab` で手持ちアイテム・他MOD含む全 HUD を非表示化（終了時復元）、`P` キーで開いたサブ画面ごと一括クローズできます。
-- **自由カメラ＆マット 3D ギズモ**：プレイヤー眼位からジャンプ無しで起動（Voxy 等の遠景 LOD 再読込を防止）。Orbit / Pan / Fly / Focus / Modal Grab 操作と、花火の発射点・爆発点の放物線編集（通常全体移動、`Alt` で単点移動、`Ctrl` で `0.5` ブロック吸着）に対応。
-- **5種のテーマ＆SDF アンチエイリアス角丸**：`Axiom`（既定）・`VS`・`VS Code`・`Google`・`Winタイル` を搭載し、透明度・角丸・文字サイズ（`100%` 基準）スライダーや 2D HSV カラーピッカーに対応。4× 超解像 SDF 同心角丸とゼロフリッカー Unicode システムフォント（36書体ドロワー＋インク基準の垂直中央補正）を採用。
-- **リアルタイム 3D インタラクティブ図鑑**：パーティクルと花火の双方に左ドラッグ 3D 回転・ダブルクリックリセット・ミニ 3D 軸表示・試射プレビュー・ワンクリック追加が可能な高精細 3D ギャラリーを内蔵。
-
-### 1. 🎆 花火ショーエディター（634種類のプリセット）
-- **豊富なプリセット**：**59種の花火ファミリー** × 2〜5配色（**通常194種**）＋ **22種の祝祭** × 20専用プリセット（**440種**）＝ **計634種**。
-- **v1.6.0 ビジュアル強化**：
-  - 高彩度 `vivid` パレット、主星の減衰をほぼゼロ（`0.9995`）にし、点滅の最低輝度を 55% に維持；
-  - パーリンノイズによる星点の速度・色・文字ドットマトリクスへの揺らぎ付与で機械的な格子感を軽減；
-  - 平面パターンを3層重ねから緩やかな曲面（`w = u * 0.16`）へ刷新し、放射拡散にも個別速度揺らぎを追加。
-- **リアル物理演算**：ベクトル初速＋空気抵抗＋重力加速度＋中心フラッシュ＋煙雲＋風で流れる燃えかす；平面パターンはプレイヤー視点に合わせて自動回転；ショットごとに6種の物理倍率（重力・点滅・尾跡・破片・煙・金粉）を調整可能。
-- **テキスト花火**：AWT フォントラスタライズにより最大24文字（日本語・中国語・英数字）を花火化（システムに CJK フォントが無い場合はリングへフォールバック）。
-- **カラーキーフレーム＆ピッカー**：1ショット最大5個のキーフレームで寿命に沿った滑らかな色補間に対応（RGB バー・HEX 入力・16色パレット内蔵）。
-- **マルチトラック・タイムライン**：トラック自動段積み、「継続時間 Xs」表示、ドラッグでタイミング調整、右端ドラッグで継続時間変更（0.5〜40秒）、ホイール移動、`-`/`+` ズーム、再生終了時の自動一時保存（Stash）＆復元対応。
-
-### 2. 🎛️ パーティクルプリセットパネル（14形状 × 22パーティクル × 12モーション）
-- 複数の幾何学レイヤーを重ね合わせ、パーティクル種類・単色/グラデ/虹色・不透明度・半径・数・揺らぎ・厚み・モーション速度/強度・寿命・遅延・オフセットをリアルタイム編集。
-- `目の前` / `照準` / `カスタム座標` / `足元` の基準点とループ再生に対応し、`config/particlepanel/scenes/<名前>.json` に保存可能。
-
-### 3. 🤖 AI 自動編成＆インタラクティブガイド
-- **AI ショー編成**：総時間（10秒〜10分）、6テーマ、22祝祭プール、密度、規模、パターン比率、フィナーレ斉射を設定可能。同時間帯の3D距離（±160 tick 内で30ブロック以上）を自動回避し、タイミング・継続時間・打ち上げ有無・ばらつきをランダム生成。
-- **ガイドと操作性**：初回起動時に画面内 **5ステップのハイライトガイド** を自動開始（10ページの完全マニュアルも搭載）。3ペインそれぞれのドラッグ可能なスクロールバーとカスタマイズ可能なショートカットキーに対応。
-
-<details>
-<summary>📚 リファレンス詳細（14形状 / 12モーション / 59花火ファミリー / 物理計算式）</summary>
-
-#### パーティクルパネル：14形状＆12モーション
-- **形状プリセット**：球体（フィボナッチ）、リング、二重らせん、ハート、五芒星、銀河（4本腕）、花火バースト、雪の結晶、DNA 二重らせん、立方体（12辺）、正弦波グリッド、竜巻、渦巻き、惑星軌道（3傾斜リング）。
-- **モーション**：`静止`、`Y軸回転`、`Z軸回転`、`拡散`、`収縮`、`上昇`、`落下`、`らせん上昇`、`波打ち`、`虹色循環`、`点滅`、`傾斜軌道`。
-
-#### 花火ファミリー分類（59ファミリー / 634プリセット）
-| カテゴリ | 含まれるファミリー |
+| バージョン | 用途 |
 | --- | --- |
-| **球形** | 牡丹、菊、柳、銀冠、星雲、蜂群、タンポポ、ストロボ、クラックル、変色、クラゲ、クロスエット、ホーステール、グリッター、スウォーム |
-| **リング** | 芯入りリング、リング、二重リング、三重リング、土星、傾斜リング |
-| **パターン** | ハート、五芒星、六芒星、十字、X字、雪の結晶、スマイル、蝶、バラ、蓮、立方体、銀河、らせん、ダイヤ、三角、音符、ゴースト |
-| **エフェクト** | ヤシ、滝、孔雀、扇、風車、波、竜巻、魚群、パラシュート、銀蛇 |
-| **コンボ** | 二重芯、二段咲き、三段咲き、マルチブレイク |
-| **地上** | 火山、噴水、マイン（地上礼花） |
-| **ロケット** | 彗星、流星、ロケット |
-| **テキスト** | LOVE、2026、你好、新年快楽、カスタム（最大24文字） |
-| **祝祭（×22）** | 各祝祭20種（計440種）、ライブラリ上部の `< 祝祭名 >` で切替 |
+| [1.8.0](https://github.com/jiaotianjian67/Particle_Panel/releases/tag/v1.8.0) | 初めての方におすすめの正式版。打ち上げの軌跡、3D ギャラリー、複数トラックのタイムライン、コマンドブロックへの書き出しに対応。 |
+| [1.8.1-beta.1](https://github.com/jiaotianjian67/Particle_Panel/releases/tag/v1.8.1-beta.1) | 大玉の密度を高め、尾を細くしたい方や、開花時の煙を消したい方向けの先行版。 |
 
-#### 物理表現式（変数：`x y z t cr cg cb alpha vx vy vz dx dy dz ddis cx cy cz`）
-| 項目 | 計算式 / 仕様 | デフォルト参考値 |
-| --- | --- | --- |
-| 主星速度 | `vx = K·dx·D^t` | `K=3.0`, `D=0.72` |
-| 重力加速度 | `vy -= G·t` | 通常 `0.0008`、柳 `0.0032`、ヤシ `0.0030` |
-| 輝度減衰 | `cr/cg/cb *= C` | 主星はほぼ減衰なし（`0.9995`） |
-| 透明度 | `alpha = max(0, 1 - t/L)` | `L` = 寿命 |
-| 点滅 | `(b + (1-b)·|sin(t·f)|)` | 最低55%の輝度を維持 |
-| 煙 / 燃えかす | 緩やかな上昇煙＋強重力＆風漂流の破片 | `EffectParams` でショット別倍率調整 |
-
-</details>
-
----
+> 正式版のファイルは `particlepanel-1.8.0+26.1.2.jar` です。配布ページの `SHA256SUMS.txt` で照合できます。画像はすべて夜のゲーム内で撮影しました。シェーダーは任意で、明るさや光のにじみは設定により変わります。
 
 <a id="quickstart"></a>
 
-## 🚀 クイックスタート
+## 初めての花火ショー
 
-| 機能 | キー / コマンド |
+`/fireworks` を入力するか、**P** を押して上部の「烟花秀」タブを選びます。編集中もゲームは進むので、夜空がよく見える場所に移動しましょう。
+
+![左のプリセット、中央の花火、右の設定、下のタイムラインを並べた夜間のエディター](screenshots/night/timeline.png)
+
+1. **一発目を選ぶ。** 左のギャラリーで赤い牡丹を試し、タイムラインに追加。右側で開花位置を調整し「预览这一发」で確認します。
+2. **間を調整する。** 金色の柳を牡丹の後に追加します。クリップをドラッグして位置を、右端で長さを変え、**Space** で再生・停止します。
+3. **構図を決める。** ハンドルで両端を移動し、**Alt** で片側だけを動かします。**Ctrl** で半ブロック刻みに合わせ、**Tab** で画面表示を切り替えます。
+4. **保存する。** **Ctrl+S** で `config/particlepanel/shows/` に保存されます。JSON を渡せば、ほかの人も編集を続けられます。
+
+**編集キー**　`Ctrl+C` / `Ctrl+V` コピーと貼り付け · `Ctrl+D` 複製 · `Delete` 削除 · `Ctrl+Z` / `Ctrl+Y` 元に戻す・やり直す
+
+<a id="features"></a>
+
+### 演目を増やす
+
+| ギャラリーで花火を回転 | 夜空に開くハート形の花火 |
+| :---: | :---: |
+| ![ギャラリーで花火を回転](screenshots/night/shells.png) | ![夜空に開くハート形の花火](screenshots/night/heart.png) |
+
+- **形を選ぶ。** 通常の 194 種類と、行事ごとに 20 種類ずつの 22 セット、計 634 種類から選べます。プレビューをドラッグして回転し、ダブルクリックで元に戻します。
+- **一発ずつ調整する。** 初速、空気抵抗、重力、明滅を調整し、最大 5 個のキーフレームで色を変えられます。文字花火には最大 24 文字を入力できます。
+- **下書きを作る。** 「AI编排」はテーマ、長さ、密度、フィナーレの一斉打ち上げをもとに、ローカルで演目を自動生成します。まずは 30 秒で作り、見せ場に好きな花火を移してみましょう。
+
+<details>
+<summary>場面に合わせた花火の選び方</summary>
+
+| 演出 | 組み方 |
 | --- | --- |
-| パーティクルパネル | **P** キー（変更可）または `/ppanel` |
-| 花火ショーエディター | パネル下部の「**烟花秀**」ボタンまたは `/fireworks` |
+| 丸い花で開幕 | 牡丹が広がったところで、尾を長く引く菊を重ねます。 |
+| 金色の雨 | 柳を高い位置で開かせ、星が落ちるまで数秒待ちます。 |
+| 形を見せる | ハートや文字の前後に間を取り、観客の位置から向きを確かめます。 |
+| 立体的なフィナーレ | 左右の噴水を交互に出し、中央上空で多段の花火を開かせます。 |
 
-### おすすめの制作手順
-1. 左側の花火ライブラリから好きなプリセットを選択（サムネイルで展開後の形状を確認できます）。
-2. タイムライン上でブロックを左右にドラッグして時刻を調整、右端ドラッグで継続時間を調整、右側パネルでオフセットや散布範囲を設定。
-3. 「**预览这一发**」で単発確認、「**播放**」で全体（ループ可）を再生。
-4. `config/particlepanel/shows/<名前>.json` に保存、または「**AI编排**」で下書きを作ってから微調整します。
+</details>
 
-> **デフォルトショートカット**（「键位」ダイアログで再割当可能）：  
-> `Delete` 削除 · `Ctrl+C` / `Ctrl+V` コピー＆ペースト · `Ctrl+D` 複製 · `Ctrl+S` 保存 · `Ctrl+Z` / `Ctrl+Y` 元に戻す/やり直し · `Space` 再生/停止
+<a id="particles"></a>
 
----
+## パーティクルの配置
+
+**P** または `/ppanel` で開きます。Y 軸の周りを回転するリングに、上昇するらせんを重ねてみましょう。半径、色、数、寿命をレイヤー別に調整できます。正面、照準位置、指定座標、足元から原点を選び、「生成」で一度だけ、「循环」で繰り返し表示します。
+
+| 3D ギャラリーで形状を選択 | 夜景の中でレイヤーを配置 |
+| :---: | :---: |
+| ![3D ギャラリーで形状を選択](screenshots/night/shapes.png) | ![夜景の中でレイヤーを配置](screenshots/night/scene.png) |
+
+14 種類の形状、22 種類の粒子、12 種類の動きを組み合わせられます。保存先は `config/particlepanel/scenes/` です。プレビューは自分の画面だけに表示されます。
+
+<a id="quality"></a>
+
+## 画面と画質
+
+**1.8.0** · 上部の「外观」で 5 つのテーマ、透明度、文字サイズ、配色を選べます。「布局」でパネル配置を、タイムラインの「键位」でキー割り当てを変更できます。
+
+**1.8.1-beta.1** · 両エディターの共通設定「设置」から外観、キー、性能を選べます。「性能」のスライダーを離すと端末に保存され、次の開花から反映されます。
+
+| テーマとカラーピッカー · 1.8.0 | 描画の細かさと開花時の煙 · 1.8.1-beta.1 |
+| :---: | :---: |
+| ![テーマとカラーピッカー](screenshots/night/theme.png) | ![描画の細かさと開花時の煙](screenshots/night/performance.png) |
+
+- 5 段階の設定で星 1 個が 1 ティックに出す通常の尾の粒子数を 1～5 個に制限します。初期値は 4（细腻）。大玉は広がりに応じて星を補います。
+- 開花時の煙は既存の演目でも初期設定でオフです。オンにすると各花火の煙の倍率が適用されます。打ち上げ中の煙は残ります。
+- シェーダー使用時に重ければ 3（均衡）をお試しください。全体の追跡上限は 45,000 個です。フレームレートは視点、解像度、シェーダー、同時に開く花火の数で変わります。
 
 <a id="export"></a>
 
-## 🧱 コマンドブロック出力とマルチプレイ再現
+## 書き出しとマルチプレイ
 
-花火ショー下部の「**导出（Export）**」から、ショー全体をワンボタン再生可能な構造物として書き出せます：
+タイムラインを石のボタン付きコマンドブロックの構造物として書き出せます。初めてならバニラの `.nbt` 形式がおすすめです。
 
-1. **バニラ構造物 `.nbt`** または **Litematica `.litematic`** を選択（参照ボタンで出力先フォルダを指定可能）。
-2. データパック関数 `particlepanel:<構造名>` を生成し、短縮コマンド `/function particlepanel:<構造名>` をクリップボードにコピー：
-   - シングルプレイでは `saves/<ワールド>/datapacks/` へ自動出力（ゲーム内で **`/reload`** 実行で有効化）；
-   - バニラ構造物は `generated/minecraft/structure/`、Litematica は `schematics/` へ出力されます。
-3. `/place template minecraft:<構造名>`（またはストラクチャーブロック）で **土台＋コマンドブロック＋石のボタン** を設置。
-4. ボタンを押すと `/ppanelplay <base64>` が実行され、ParticlePanel + AnotherColorBlock を導入済みの全クライアントへショーが配信・再現されます。
+1. 「导出」でバニラの構造物を選択します。シングルプレイではデータパックと構造物がワールドに保存されたことを確認してから `/reload` を実行します。
+2. 書き出した `command.txt` の `/function particlepanel:<名前>` をそのまま実行して試します。生成された名前の末尾の識別子も含めてください。
+3. 同じ名前で `/place template minecraft:<名前>` を実行し、設置したボタンを押すと再生できます。
 
-### ⚠️ パフォーマンスと注意点
-- パーティクルパネルは1シーン `6,000` 粒子以内を推奨（`Runner` 上限：`MAX_TRACKED = 45000`、`MAX_SPAWN_PER_TICK = 3600`）。
-- 編集画面を開いている間もワールドは停止しません。安全な開けた場所で空に向けて再生してください。
-- Minecraft `26.1.x` 専用です。`.litematic` 出力は実機 Litematica 環境でのロード未検証のため、バニラ `.nbt` の利用を推奨します。
-- MOD 内の UI 表記は現在簡体字中国語がベースです（一部英語／中国語識別子を含む）。
-
----
-
-## 📋 更新履歴（Changelog）
-
-- **v1.8.0**：**リアル花火物理エンジン刷新 & 全領域ディープ最適化正式版**——[DynFirework](https://github.com/TianKong-y/DynFirework) 着想の二次空気抵抗・黒体冷却・多段破裂/クロセット/クラックル/ストロボ物理および同期 3D ギャラリープレビューを再構築し、夜間フルブライトと Iris シェーダー下でも白飛びしない高彩度発色へ調整。オフスクリーン UI キャッシュ（静止時 >1,400 FPS）、UI バッチ描画、`ParticleVertexBatch` 一括頂点書き込み、永続星頭＆三次元弧長距離 LOD 軌跡、連続打ち上げトレイル、`O(N)` 粒子回収・単一パス弾道ステップ・ゼロアロケーション抽出を導入し、1080p 45発負荷テストでシェーダーなし **214.3 FPS** / Iris 有効時 **135.2 FPS** を達成（詳細は[最適化レポート](docs/OPTIMIZATION_v1.8.0-beta.5.md)を参照）。
-
-- **v1.7.2**：**ドック配置・タイムライン・モーション体験刷新正式版**——ドラッグ移動・8方向リサイズ可能なドックレイアウト＆重複なしスナッププレビュー、最大5件のレイアウトプリセット保存に対応；同心角丸・マイクロインタラクション・SDF アンチエイリアス展開矢印・多段階折りたたみパラメータ欄、対数カメラスピードスライダー＋数値入力、テーマ統一ツールチップ＆動的キーバインド表示、滑らかな減衰ホイールスクロール、縦横デュアルスクロール＆ズーム同期対応の花火タイムライン、および横方向ストレッチ・自動列数リフロー＋臨界減衰 S 字アニメーションを備えた 3D ギャラリーを実装。
-- **v1.7.1**：**ビジュアル最適化＆UI・モーション刷新正式版**——Axiom 風 3D ビューポート作業空間、Voxy 対応ゼロジャンプ自由カメラ、マット 3D ギズモ＆発射/爆発点放物線編集、5種カスタムテーマ（`Axiom` 既定 / `VS` / `VS Code` / `Google` / `Winタイル`）＆ 2D HSV ピッカー、4× SDF 同心角丸、ゼロフリッカー高精細システムフォント（36書体ドロワー＋光学中央補正）、パーティクル／花火 3D 対話ギャラリー、手持ち/HUD 完全非表示、多階層 `P` クローズを実装。
-- **v1.6.0**：全体的な高輝度化（彩度強調・主星減衰ほぼゼロ・点滅下限55%）；星点速度/色および文字ドットへのパーリンノイズ付与；平面パターンの緩やかな曲面化；AI 編成のランダム化強化；出力先フォルダ参照ダイアログ追加；`Shot.copy()` の `effects` コピー修正。
+**マルチプレイ** · サーバーと観客全員に上記の 3 つの MOD が必要です。管理者はコマンドブロックを有効にし、サーバーのワールド内の `datapacks/` に ZIP、`generated/minecraft/structure/` に NBT を置いてから、上の手順で読み込んでください。
 
 <details>
-<summary>📜 過去のバージョン（1.5.0 – 1.0.0）</summary>
+<summary>保存先と書き出しファイル</summary>
 
-- **1.5.0**：初期サイズ3、打ち上げ軌跡縮小＆導火線スパーク、AI 位置衝突回避、3ペインスクロールバー＆マウスホイール領域判定、ショートカット編集、5ステップガイド、データパック `/function` 出力対応。
-- **1.4.0**：14種リアル花火（42プリセット）＋22祝祭×20種（計634）、ショット別6種物理倍率、10ページマニュアル、AI 編成、`.nbt` / `.litematic` 出力。
-- **1.3.0**：1.35倍大型化、煙雲・落下燃えかす・風漂流、3段加速打ち上げ、Stash/復元、サーバー配信 `/ppanelplay`。
-- **1.2.0**：物理演算刷新（速度ベクトル・減衰・重力・点滅・余燼）、テキスト花火、サムネイル、ドラッグタイムライン、カラーキーフレーム＆ピッカー。
-- **1.1.0**：花火ショーエディター＆ `/fireworks` 実装。
-- **1.0.0**：パーティクルプリセットパネル初版（14形状・多層構成・JSON保存）。
+| ゲームフォルダーからの相対パス | 用途 |
+| --- | --- |
+| `config/particlepanel/shows/` | 花火ショーの JSON |
+| `config/particlepanel/scenes/` | シーンの JSON |
+| `config/particlepanel/stash.json` | 一時保存した演目 |
+| `config/particlepanel/shortcuts.json` | 編集キー |
+| `config/particlepanel/firework-quality.txt` | 描画の細かさと開花時の煙 · 1.8.1-beta.1 |
+| `config/particlepanel/exports/` | 演目、コマンド、説明書、構造物、データパックの標準出力先 |
 
-</details>
-
----
-
-## 🛠️ 開発者向け・オフラインビルド
-
-本プロジェクトは Gradle を使わず、Java 25＋ローカルの Minecraft `26.1.2` jar を用いた**オフライン `javac` ビルド**を採用しています：
-
-- 📘 開発・引き継ぎドキュメント：[HANDOFF.md](HANDOFF.md)
-- 📌 注意事項チェックリスト：[AGENTS.md](AGENTS.md)
-
-```bash
-# Git Bash でビルド（dist/ へ出力）
-./build.sh
-
-# 回帰テスト実行（[AUTOTEST] fw validate -> ok=634 bad=0 total=634 を確認）
-python make_launcher.py TestWorld "-Dparticlepanel.autotest=both"
-cmd //c test/run.bat
-```
-
-<details>
-<summary>📂 ソース構成（Java 42ファイル）</summary>
-
-```text
-src/main/java/com/particlepanel/
-├─ ParticlePanelMain.java         # 共通エントリーポイント（ShowPayload & /ppanelplay）
-├─ ParticlePanelClient.java       # クライアントエントリー（キー・コマンド・tick）
-├─ net/ShowPayload.java           # サーバー→クライアント演出パケット
-├─ panel/                         # データモデル、634プリセット、物理式、AI、構造/データパック出力
-├─ ui/                            # パネル/花火/チュートリアル画面、カラーピッカー、キー設定
-└─ dev/DevAutoTest.java           # -Dparticlepanel.autotest=... 指定時のみ有効な自動テスト
-```
+`.litematic` は `schematics/` にも出力できます。Litematica での読み込みは未検証です。
 
 </details>
-
----
 
 <a id="credits"></a>
 
-## 📦 前提MODとクレジット
+## 開発と謝辞
 
-- **必須前提MOD**：[**AnotherColorBlock (`particleex`)**](https://github.com/noone89A/AnotherColorBlock)（作者：`noone89`、CC0 版 *AnotherColorBlock* から派生したコミュニティメンテナンス版、**GNU GPL-3.0**）  
-  ParticlePanel は独立したパーティクルエンジンではなく、パーティクル生成に `AnotherColorBlock` の `ParticleUtil` を直接利用しています（前提MODのソースは再配布していません）。対応版は [noone89A/AnotherColorBlock Releases](https://github.com/noone89A/AnotherColorBlock/releases) より入手してください。
-- **物理演出リファレンス**：[**TianKong-y/DynFirework**](https://github.com/TianKong-y/DynFirework)（**GNU GPL-3.0**）
-  `1.8.x` シリーズのリアルな花火物理挙動（二次空気抵抗・終端速度による落下曲線・黒体冷却発光トレイル・Crossette/Crackle/Strobe 挙動など）の設計はオープンソースプロジェクト `DynFirework` から着想を得て、クリーンな Java ネイティブ実装として構築されています。原作者の公開に心より感謝いたします。
-- **フレームワーク**：[Fabric Loader](https://github.com/FabricMC/fabric-loader) & [Fabric API](https://github.com/FabricMC/fabric)
-- **ライセンス**：本MODは **[GNU GPL-3.0](LICENSE)** の下で公開されており、`AnotherColorBlock` および `DynFirework` の GPL-3.0 ライセンスと完全に互換性があります。`noone89`、`DynFirework` 作者、原 CC0 版作者、および Mojang Studios とは一切関係ありません。
+JDK 25 と Git Bash を使用します。[環境構築の手順](HANDOFF.md) に従って依存関係とパスを設定し、`./build.sh` を実行すると `dist/` に JAR が生成されます。
 
-### 🤝 コントリビューター / Contributors
+[リリース](https://github.com/jiaotianjian67/Particle_Panel/releases) · [1.8.0 計測結果](docs/OPTIMIZATION_v1.8.0-beta.5.md) · [画質比較](https://github.com/jiaotianjian67/Particle_Panel/blob/v1.8.1-beta.1/docs/OPTIMIZATION_v1.8.1-beta.1.md) · [バージョンの系譜](https://github.com/jiaotianjian67/Particle_Panel/blob/v1.8.1-beta.1/docs/VERSIONS.md) · [不具合報告](https://github.com/jiaotianjian67/Particle_Panel/issues)
 
-- **[jiaotianjian67](https://github.com/jiaotianjian67)** — プロジェクト発案・メンテナー
-- **GPT (OpenAI)** — AI コントリビューター（初期アーキテクチャ・花火システム・コア実装協力）
-- **Antigravity (Google DeepMind)** — AI コントリビューター（1.7.x ビジュアル／UI・モーション刷新、検証およびリリース協力）
+- [AnotherColorBlock / ParticleEx](https://github.com/noone89A/AnotherColorBlock) · パーティクルの生成に必要な前提 MOD。
+- [TianKong-y/DynFirework](https://github.com/TianKong-y/DynFirework) · 1.8.x の空気抵抗、尾の冷却、十字分裂、明滅の表現で参考にしたプロジェクトです。別途導入する必要はありません。
+- [Fabric Loader](https://github.com/FabricMC/fabric-loader) · [Fabric API](https://github.com/FabricMC/fabric)
+- メンテナー [jiaotianjian67](https://github.com/jiaotianjian67) · 開発協力 GPT (OpenAI), Antigravity (Google DeepMind)
 
----
+[GNU GPL-3.0](LICENSE) · 本プロジェクトは独立して開発されており、Mojang Studios および上記 MOD の作者とは提携していません。
 
 <a id="star-history"></a>
+<details>
+<summary>Star History</summary>
 
-## 📈 プロジェクト成長 · Star History
+[![Star History](https://api.star-history.com/svg?repos=jiaotianjian67/Particle_Panel&type=Date)](https://www.star-history.com/#jiaotianjian67/Particle_Panel&Date)
 
-<div align="center">
-
-<p>
-  <img src="https://img.shields.io/github/stars/jiaotianjian67/particlepanel?style=for-the-badge&color=facc15" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/jiaotianjian67/particlepanel?style=for-the-badge&color=38bdf8" alt="Forks" />
-  <img src="https://img.shields.io/github/downloads/jiaotianjian67/particlepanel/total?style=for-the-badge&color=34d399" alt="Downloads" />
-  <img src="https://img.shields.io/github/issues/jiaotianjian67/particlepanel?style=for-the-badge&color=fb7185" alt="Issues" />
-</p>
-
-<a href="https://www.star-history.com/#jiaotianjian67/particlepanel&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=jiaotianjian67/particlepanel&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=jiaotianjian67/particlepanel&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=jiaotianjian67/particlepanel&type=Date" />
-  </picture>
-</a>
-
-</div>
+</details>
