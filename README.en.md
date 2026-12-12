@@ -20,7 +20,7 @@
 
 <sub>Golden trails and red peonies in a 45-shot night show · ParticlePanel 1.8.0 · Iris / iterationT 3.2.0 High · 1920 × 1080</sub>
 
-[Installation](#download) · [Your first show](#quickstart) · [Particle scenes](#particles) · [Workspace and quality](#quality) · [Export and multiplayer](#export) · [Development and credits](#credits)
+[Installation](#download) · [Your first show](#quickstart) · [Particle scenes](#particles) · [Workspace and quality](#quality) · [Appearance gallery](#appearance) · [Export and multiplayer](#export) · [Development and credits](#credits)
 
 </div>
 
@@ -98,11 +98,29 @@ Combine 14 shapes, 22 particle types and 12 motions. Scenes are saved in `config
 
 **1.8.0** · Open Appearance (外观) for five themes, opacity, font size and colors. Layout (布局) controls panel placement. Rebind shortcuts from the timeline’s 键位 button.
 
-**1.8.1-beta.1** · Both editors share Settings (设置). Choose Appearance, Keys or Performance (性能). Release the slider to save locally. The next burst uses your choice.
+<a id="appearance"></a>
 
-| Theme and color picker · 1.8.0 | Detail and burst smoke · 1.8.1-beta.1 |
+### Appearance gallery · 1.8.0
+
+Select an image to view the full 1080p screenshot.
+
+| Axiom · Accent color and opacity | Google · Color picker and palette |
 | :---: | :---: |
-| ![Theme and color picker](screenshots/night/theme.png) | ![Detail and burst smoke](screenshots/night/performance.png) |
+| [![Axiom · Accent color and opacity](screenshots/night/axiom.png)](screenshots/night/axiom.png) | [![Google · Color picker and palette](screenshots/night/theme.png)](screenshots/night/theme.png) |
+
+| Font family and size | Corner radius · 6 px |
+| :---: | :---: |
+| [![Font family and size](screenshots/night/fonts.png)](screenshots/night/fonts.png) | [![Corner radius · 6 px](screenshots/night/corners.png)](screenshots/night/corners.png) |
+
+| Layout presets | Floating properties panel |
+| :---: | :---: |
+| [![Layout presets](screenshots/night/layouts.png)](screenshots/night/layouts.png) | [![Floating properties panel](screenshots/night/floating.png)](screenshots/night/floating.png) |
+
+### Performance settings · 1.8.1-beta.1
+
+Both editors share Settings (设置). Choose Appearance, Keys or Performance (性能). Release the slider to save locally. The next burst uses your choice.
+
+![Detail and burst smoke](screenshots/night/performance.png)
 
 - The five steps cap regular trail particles per star per game tick at 1–5. Rich (4) is the default. Larger shells gain extra stars based on their spread.
 - Burst smoke is off by default, including in older shows. Turn it on to use each shot’s smoke multiplier. Launch smoke stays visible.
